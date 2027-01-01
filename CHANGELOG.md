@@ -1,5 +1,16 @@
 # Histórico de versões
 
+## 5.12
+- Sistema mãe › Versões: botão "Liberar vX aos clientes" (passa a versão ao ramo estável e manda cada cliente ativo atualizar na hora), "Voltar à anterior" e histórico. Avisa quando a versão precisa de banco novo. Função liberar-versao + segredo GITHUB_TOKEN_LIBERAR.
+
+## 5.11
+- Excluir usuário: em Ajustes › Usuários (administrador do cliente) e no Sistema mãe › Usuários. Apaga só o acesso; tudo o que a pessoa lançou continua. Ninguém exclui a si mesmo nem o suporte (schema 6).
+
+## 5.10
+- Ajustes do cliente mostram só o que ele ajusta: sem Conexão (URL e chave), sem painéis de módulos desligados na licença, importação de backup só para administrador, sem instruções de Supabase.
+- Suporte fixo (schema 5): o e-mail do suporte é sempre administrador; ninguém do cliente consegue tirá-lo, bloqueá-lo ou trocar a senha dele, e a configuração não pode ser apagada. Aparece como "SUPORTE · fixo" na lista de usuários.
+- Fotos de pessoas enquadradas pelo rosto (parte de cima da foto), não pelo centro.
+
 ## 5.9 — 01/01/2027
 - GPS pelo CSV do K-Sport/Catapult: cada atividade separada, total da sessão, aquecimento de jogo fora do total, vários arquivos no mesmo dia somam.
 - Aba GPS nova: Dia (cartões de leitura rápida, tabela com as métricas escolhidas, médias por grupo, % do mesmo MD, % da média de jogo e % do jogo anterior), Atividades (liga cada atividade à tarefa da sessão), Semana (índice relativo ao jogo por dia), Por MD (padrão de cada dia do microciclo por atleta) e Aguda:crônica.
@@ -12,6 +23,7 @@
 - Relatórios: marcar campos não volta mais a tela para o topo.
 - Sistema mãe: painel de clientes (teste, bloqueio, módulos, marca de cada um, config.js pronto), módulos em evolução, tela de acesso suspenso, exemplos de tudo em ?demo=1.
 - Ajustes › Usuários: bloquear e liberar quem entra.
+- Sistema mãe › Usuários de cada cliente: adicionar pessoa, bloquear, liberar, definir senha e tornar adm sem abrir o Supabase do cliente (função usuarios-clientes; a Secret key de cada cliente fica só nos segredos do sistema mãe).
 - Grupos e siglas (Ajustes): RTP, DM, goleiros ou grupos manuais; filtram o GPS, aparecem na presença da sessão e podem ficar fora da média do elenco. Quem está no DM, na transição ou no RTP sai do G1–G4 (Início, presença e GPS) e aparece na linha da própria sigla.
 - Relatórios: a coluna de opções não volta mais para o topo ao marcar um campo.
 - Bem-estar: cores e situação seguem Ajustes › Performance, inclusive a nota de sono, estresse e cansaço (atenção e alerta).
