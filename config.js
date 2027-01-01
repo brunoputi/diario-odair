@@ -2,8 +2,8 @@
    url e key: Supabase do cliente (Project URL sem /rest/v1 e Publishable key sb_publishable_…).
    licenca, maeUrl e maeKey: ligam este site ao painel do sistema mãe (liberar, bloquear, módulos, marca). */
 window.DT_CONFIG = {
-  url: '',
-  key: '',
+  url: 'https://vyevmslrcwrjabzsqlgk.supabase.co',
+  key: 'sb_publishable_N04WVxH8s4rznVtrzZixlQ_TNqd1-ix',
   nome: 'Odair Hellmann',
   produto: 'Diário de Treino',
   escudo: '',
